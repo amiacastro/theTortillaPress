@@ -1,0 +1,99 @@
+/* Base styles */
+body {
+  font-family: 'Press Start 2P', cursive, monospace;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+  color: #121212;
+  line-height: 1.6;
+}
+
+/* Header styles */
+header {
+  border-bottom: 1px solid #e2e2e2;
+  padding: 2rem 0 0.5rem 0;
+  background: #fff;
+}
+
+header h1 {
+  font-family: 'Press Start 2P', cursive, monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0;
+  color: #121212;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 1.1;
+}
+
+/* Navigation styles */
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0.5rem 0;
+  gap: 2.5rem;
+  border-top: 1px solid #e2e2e2;
+  border-bottom: 1px solid #e2e2e2;
+  background: #faf9f7;
+}
+
+nav a {
+  text-decoration: none;
+  color: #121212;
+  font-family: 'Press Start 2P', cursive, monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 0.75rem 0;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #326891;
+  text-decoration: underline;
+}
+
+/* Main content styles */
+main {
+  max-width: 700px;
+  margin: 2.5rem auto;
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 0;
+  box-shadow: none;
+  border-left: 1px solid #e2e2e2;
+  border-right: 1px solid #e2e2e2;
+}
+
+main h2 {
+  font-family: 'Press Start 2P', cursive, monospace;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #121212;
+  border-bottom: 1px solid #e2e2e2;
+  padding-bottom: 0.5rem;
+}
+
+main p {
+  font-family: 'Press Start 2P', cursive, monospace;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+/* Footer styles */
+footer {
+  text-align: center;
+  padding: 1.5rem 0 1rem 0;
+  background: #fff;
+  color: #888;
+  font-size: 0.85rem;
+  border-top: 1px solid #e2e2e2;
+  margin-top: 2rem;
+  font-family: 'Press Start 2P', cursive, monospace;
+}
