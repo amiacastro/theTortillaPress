@@ -1,3 +1,7 @@
+:root {
+  --border-color: #663b3b;
+}
+
 /* Base styles */
 body {
   font-family: 'Press Start 2P', cursive, monospace;
@@ -8,11 +12,18 @@ body {
   line-height: 1.6;
 }
 
+.websiteBox {
+  max-width: 75%;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  border: #d1cccc 2px solid;
+  background-color: rgb(245, 230, 230);
+}
+
 /* Header styles */
 header {
-  border-bottom: 1px solid #e2e2e2;
+  border-bottom: 1px solid var(--border-color);
   padding: 2rem 0 0.5rem 0;
-  background: #fff;
 }
 
 header h1 {
@@ -36,9 +47,8 @@ nav ul {
   padding: 0;
   margin: 1.5rem 0 0.5rem 0;
   gap: 2.5rem;
-  border-top: 1px solid #e2e2e2;
-  border-bottom: 1px solid #e2e2e2;
-  background: #faf9f7;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
 }
 
 nav a {
@@ -60,13 +70,12 @@ nav a:hover {
 /* Main content styles */
 main {
   max-width: 700px;
-  margin: 2.5rem auto;
-  background: #fff;
+  margin: .5rem auto;
   padding: 2rem 2.5rem;
   border-radius: 0;
   box-shadow: none;
-  border-left: 1px solid #e2e2e2;
-  border-right: 1px solid #e2e2e2;
+  /* border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color); */
 }
 
 main h2 {
@@ -76,7 +85,7 @@ main h2 {
   margin-top: 0;
   margin-bottom: 1rem;
   color: #121212;
-  border-bottom: 1px solid #e2e2e2;
+  border-bottom: 1px solid var(--border-color);
   padding-bottom: 0.5rem;
 }
 
@@ -90,10 +99,9 @@ main p {
 footer {
   text-align: center;
   padding: 1.5rem 0 1rem 0;
-  background: #fff;
   color: #888;
   font-size: 0.85rem;
-  border-top: 1px solid #e2e2e2;
+  border-top: 1px solid var(--border-color);
   margin-top: 2rem;
   font-family: 'Press Start 2P', cursive, monospace;
 }
