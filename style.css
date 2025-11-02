@@ -1,5 +1,12 @@
 :root {
   --border-color: #663b3b;
+
+  /* color palet */
+  --brown: #733D26;
+  --light-brown: #AF7F73;
+  --light-pink: #F9D0DE;
+  --pink: #F8B0C8;
+  --dark-pink: #F790B2;
 }
 
 /* Base styles */
@@ -10,6 +17,13 @@ body {
   padding: 0;
   color: #121212;
   line-height: 1.6;
+
+  /* Background */
+  /* background-image: url('/assets/backgroundPic.png');
+  background-repeat: repeat;
+  background-size: 500px; 
+  background-position: top left; */
+  
 }
 
 .websiteBox {
@@ -20,10 +34,26 @@ body {
   background-color: rgb(245, 230, 230);
 }
 
+
+#logo {
+  display: block;
+  margin: 0 auto;
+  /* responsive size: min 120px, preferred 35vw, max 400px */
+  width: clamp(120px, 35vw, 400px);
+  max-width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+
+
+  /* filter: invert(20%) sepia(90%) saturate(500%) hue-rotate(360deg) brightness(60%) contrast(90%); */
+}
+
 /* Header styles */
 header {
   border-bottom: 1px solid var(--border-color);
   padding: 2rem 0 0.5rem 0;
+  padding-top: 1rem;
 }
 
 header h1 {
@@ -46,7 +76,7 @@ nav ul {
   list-style: none;
   padding: 0;
   margin: 1.5rem 0 0.5rem 0;
-  gap: 2.5rem;
+  gap: clamp(8px, 5vw, 32px);
   border-top: 1px solid var(--border-color);
   border-bottom: 1px solid var(--border-color);
 }

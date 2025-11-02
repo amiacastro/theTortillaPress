@@ -5,12 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Tortilla Press</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="games.css">
+  <script src="game1_fb.js" defer></script>
 </head>
 <body>
   <div class="websiteBox">
 
     <header>
-      <h1>The Tortilla Press</h1>
+      <!-- <h1>The Tortilla Press</h1> -->
+      <img id="logo" src="/assets/TheTortillaPress.png" alt="Tortilla Press Logo" style="width:400px;height:auto;">
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -22,10 +25,8 @@
     </header>
 
     <main>
-      <section>
-        <h2>20 Game Challenge</h2>
-        <p>Your favorite spot for fresh tortillas and more.</p>
-      </section>
+      <h2>Game 1: FlappyGoose</h2>
+      <canvas id="game1_fb" class="game-canvas" width="200" height="200"></canvas>
     </main>
 
     <footer>
